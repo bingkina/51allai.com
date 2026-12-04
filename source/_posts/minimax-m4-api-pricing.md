@@ -28,11 +28,11 @@ date: 2026-12-04 09:57:00
 categories:
   - 大模型
 description: MiniMax M4 已上线 MiniMax Code、M Plan 和 API，支持百万 Token 上下文。国内 API 每百万 Token 输入 5 元、输出 20 元。本文列出国内外计费、调用方式和一次请求的费用示例。
-cover:
+cover: https://images.51allai.com/blog/minimax-m4-api-pricing-cover_20261204_100746.png
 ---
 
 > 12 月 3 日，MiniMax 发布新一代多模态模型 M4，可通过 MiniMax Code、M Plan 和 API 使用。M4 支持百万 Token 上下文，国内 API 每百万 Token 输入 5 元、输出 20 元，命中缓存的输入按每百万 Token 0.3 元计费。
-![MiniMax M4 发布与国内 API 输入价格封面](待补图)
+![MiniMax M4 发布与国内 API 输入价格封面](https://images.51allai.com/blog/minimax-m4-api-pricing-cover_20261204_100746.png)
 
 ## M4 延续百万 Token 上下文
 
@@ -40,7 +40,7 @@ M4 有 2.74 万亿个模型参数，处理每个 Token 时会启用其中约 660
 
 在 OpenRouter 上，M4 可以接收文本、图片或视频，返回文本。例如，可以把页面截图和修改要求一起交给模型，让它给出对应的代码。M4 的上线演示还展示了用 Rust 编写的桌面浏览器在打开网页后运行待办应用的过程。
 
-![MiniMax M4 编写的桌面浏览器运行待办网页](待补图)
+![MiniMax M4 编写的桌面浏览器运行待办网页](https://images.51allai.com/blog/minimax-m4-api-pricing-browser-demo_20261204_100754.jpg)
 
 ## 国内 API 输入每百万 Token 5 元，输出 20 元
 
