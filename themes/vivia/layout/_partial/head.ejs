@@ -234,7 +234,7 @@
       if (isAboutPage) pageSchema.mainEntity = {'@id': organizationId};
       schemaGraph.push(pageSchema);
 
-      var collectionPosts = isTopicPage ? topic_posts(page.topic_tags, 20) : ((page.posts && (is_home() || is_category())) ? page.posts.toArray() : []);
+      var collectionPosts = isTopicPage ? topic_posts(page.topic_tags) : ((page.posts && (is_home() || is_category())) ? page.posts.toArray() : []);
       if (!shouldNoindex && collectionPosts.length) {
         var listItems = [];
         collectionPosts.forEach(function(post, index){

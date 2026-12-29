@@ -1,6 +1,7 @@
 ---
 title: Anthropic 宣布 Claude Code 每周限制临时上调 50%，有效期至 7 月 13 日
 date: 2026-05-14 20:46:58
+updated: 2026-12-29 14:14:00
 permalink: posts/2026/05/claude-code-weekly-limit-increase-50/
 categories:
   - 行业观察
@@ -25,3 +26,7 @@ description: "Anthropic 宣布 Claude Code 每周使用限制临时上调50%，�
 过去数月，Hacker News 和 Reddit 上持续有用户反馈 Claude Code 的周限制消耗过快。Pro 和 Max 5x 计划的用户报告在中等使用强度下数小时内即可耗尽配额。社区对 Anthropic 此前未提前通知即收紧限制的批评也引发过讨论。
 
 此次调整被社区视为对开发者反馈的回应，但属于临时性措施，7 月 13 日后是否续期尚未公布。
+
+## 后续进展
+
+这项临时优惠后来[延长至 8 月 19 日](/posts/2026/07/claude-code-weekly-limit-august/)。延期沿用原有的 50% 增幅，五小时窗口单独计算。文中的活动期限已过。

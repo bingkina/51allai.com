@@ -1,5 +1,6 @@
 ---
 title: DeepSeek V4-Pro 限时折扣改为永久降价
+updated: 2026-12-29 14:14:00
 permalink: posts/2026/05/deepseek-v4-pro-discount-permanent/
 tags: [deepseek, deepseek-v4, pricing, product-update]
 categories: [行业观察]
@@ -38,3 +39,7 @@ DeepSeek 此次调价并非孤立事件。2025 年 2 月，DeepSeek 曾率先推
 ## 影响
 
 限时折扣变永久定价，直接消除了用户的"折扣结束后续费暴涨"顾虑。对 Agent 场景尤其利好——长链路调用可以按当前促销价做长期成本规划，而不需要为价格回弹留预算冗余。
+
+## 后续进展
+
+本文记录的是 5 月的定价变化。核对后续账单时，可参阅 [9 月关于 V4 Pro API 保留及价格的说明](/posts/2026/09/deepseek-v4-pro-api-continues/)，并区分模型版本、输入缓存命中和输出用量。

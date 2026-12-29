@@ -79,6 +79,13 @@
     <% } %> 
   </div>
   <% if (!index){ %>
+    <% const topics = article_topics(post); if (topics.length) { %>
+      <nav class="home-topic-links" aria-label="相关专题">
+        <% topics.forEach(function(topic) { %>
+          <a href="<%- url_for(topic.path) %>"><%= topic.title %></a>
+        <% }); %>
+      </nav>
+    <% } %>
     <%- partial('post/nav') %>
     <% if (is_post()) { %>
       <%- partial('post/related') %>

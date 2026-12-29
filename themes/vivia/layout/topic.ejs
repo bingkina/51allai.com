@@ -1,4 +1,4 @@
-<% const topicPosts = topic_posts(page.topic_tags, 20); %>
+<% const topicPosts = topic_posts(page.topic_tags); %>
 <article class="topic-page" data-pagefind-body>
   <header class="topic-header">
     <p class="home-intro-kicker">51AllAI 精选专题</p>
@@ -10,11 +10,11 @@
     <h2 id="topic-stories-title">最新报道与时间线</h2>
     <p class="topic-note">按发布日期排列，保留每篇报道发布时的版本与适用范围。历史消息不代表产品当前状态。</p>
     <ol class="topic-story-list">
-      <% topicPosts.forEach(function(post) { %>
+      <% topicPosts.forEach(function(post, position) { %>
         <li>
           <time datetime="<%= post.date.toISOString() %>"><%= date(post.date, 'YYYY-MM-DD') %></time>
           <h3><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
-          <p><%= post.description || truncate(strip_html(post.content), {length: 140}) %></p>
+          <% if (position < 5) { %><p><%= post.description || truncate(strip_html(post.content), {length: 140}) %></p><% } %>
         </li>
       <% }); %>
     </ol>

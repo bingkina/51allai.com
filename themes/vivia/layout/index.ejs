@@ -8,6 +8,11 @@
     <a href="<%- url_for('/categories/多模态/') %>">多模态</a>
     <a href="<%- url_for('/categories/行业观察/') %>">行业观察</a>
     <a href="<%- url_for('/topics/') %>">精选专题</a>
+    <% if (page.current === 1) { %>
+      <% site.pages.toArray().filter(item => item.layout === 'topic').sort((a, b) => a.path.localeCompare(b.path)).forEach(function(item) { %>
+        <a href="<%- url_for(item.path) %>"><%= item.title.replace(/专题$/, '') %></a>
+      <% }); %>
+    <% } %>
   </nav>
 </section>
 

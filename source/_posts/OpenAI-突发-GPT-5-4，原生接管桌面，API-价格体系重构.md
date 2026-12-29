@@ -1,5 +1,6 @@
 ---
 title: OpenAI 突发 GPT-5.4，原生接管桌面，API 价格体系重构
+updated: 2026-12-29 14:14:00
 permalink: posts/2026/03/openai-gpt-5-4-desktop/
 description: "OpenAI 在 GPT-5.3 发布仅两天后突袭发布 GPT-5.4，将推理编程和 Agent 工作流整合为统一体，OSWorld-Verified 基准测试成功率75%首次超越人类基准72.4%，引入思维预览机制允许实时打断，长文本超272k时价格翻倍。"
 categories: 大模型
@@ -34,3 +35,7 @@ OpenAI 对 API 定价进行了显著调整，并引入了基于上下文长度�
 Pro 版 (GPT-5.4 Pro)：输入 $30.00 / 1M tokens，输出 $180.00 / 1M tokens（针对科研级推理任务）。
 
 长文本溢价：虽然支持 1,050,000 tokens 上下文，但当 Prompt 超过 272k tokens 时，输入价格翻倍，输出价格上涨 50%。
+
+## 后续进展
+
+通过 ChatGPT 账号登录 Codex 的用户，还需留意 [GPT-5.4 与 GPT-5.4 mini 的移除安排](/posts/2026/08/codex-gpt-54-retirement/)。这份安排针对特定登录方式，不能据此判断 API 是否可用。
